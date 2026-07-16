@@ -1,0 +1,6 @@
+{
+  "name": "Weather Intelligence",
+  "description": "An interactive, elegant weather forecasting and smart intelligence platform providing real-time metrics, a 7-day visual forecast, and personalized daily planning recommendations.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
